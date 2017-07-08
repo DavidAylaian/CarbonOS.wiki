@@ -10,21 +10,22 @@ Look at the style of the code surrounding yours and try to make it as similar as
 No spaces, please.
 
 ### Name things well.
-One letter names are only allowed for variables that are counters.
+One letter names are only allowed for variables that are counters (for example, in a `for` loop).
 
 ### Eliminate redundant code.
 There should be no unused variables or obvious inefficiencies.
 
-### Add a space after keywords.
+### Add a space between keywords and parameters.
 ```c
 if (condition) { ... }   // good
 if(condition) { ... }    // bad
 ```
-### Add a space after parameters.
+### Add a space after parameters if there is more code on the same line.
 ```c
 if (condition) { ... }   // good
 if (condition){ ... }    // bad
 ```
+
 ### Items separated by commas should have spaces between them.
 ```c
 int list[3] = {1, 2, 3}; // good
