@@ -37,3 +37,6 @@ int list[3] = {1,2,3};   // bad
 printf("some text");	// good
 printf ("some text");	// bad
 ```
+
+### Includes should be in alphabetical order.
+Also, try to include all of the header files you'll be using code from, even if another header already includes it.
