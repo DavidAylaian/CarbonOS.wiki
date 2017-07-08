@@ -30,3 +30,9 @@ if (condition){ ... }    // bad
 int list[3] = {1, 2, 3}; // good
 int list[3] = {1,2,3};   // bad
 ```
+
+### There shouldn't be a space between function names and their parameters.
+```c
+printf("some text");	// good
+printf ("some text");	// bad
+```
